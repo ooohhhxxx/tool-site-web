@@ -1,11 +1,11 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "date": "2026-12-03",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-web/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 23106314,
-  "sha256": "41604b119df8c26e32de7d0eed6f22bf84475e431fa7670b1dfc8a08a2922974",
+  "size": 23109161,
+  "sha256": "b4e6916088d936445e13eb02e4785a41d18c613127b7b041fae6a476f0ab5e8f",
   "mirrors": [
     {
       "name": "Gitee 国内镜像（最新版）",
@@ -16,9 +16,9 @@
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.0",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-web/releases/download/v1.1.0/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.1",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-web/releases/download/v1.1.1/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.0：审计日志加主机维度与自动清理；修复导出 CSV/保存终端/连 SSH 三处点了没反应；只读模式现在也拦截串口发送。"
+  "notes": "v1.1.1：修复桌面版所有导出存不下文件的问题（审计 CSV / 终端日志 / 点位导出 / SFTP 打包）。"
 }
