@@ -96,7 +96,7 @@ footer a{color:#7b8a9e;text-decoration:underline}
         <a class="btn" href="https://gitee.com/ooohhhxxx/tool-site-web/releases/download/latest/UltimateToolWeb-Setup.exe">立即免费下载</a>
         <a class="btn btn-doc" href="./SOP.html">查看操作手册</a>
       </div>
-      <p class="meta">版本 v1.0.19 · 2026-12-01 · Windows 10/11 x64 · 23 MB · 免费</p>
+      <p class="meta">版本 v1.1.0 · 2026-12-03 · Windows 10/11 x64 · 23 MB · 免费</p>
       <p class="mirror-tip"><strong>gitee 打不开？</strong>改用 <a href="https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe">备用下载</a>（GitHub Pages，同一安装包、同一 SHA256） ｜ 历史版本见 <a href="https://gitee.com/ooohhhxxx/tool-site-web/releases">Release 页</a>；版本清单见 <a href="./version.json">version.json</a>（含 SHA256 校验值）</p>
     </div>
     <div class="hero-shot">
@@ -254,9 +254,22 @@ footer a{color:#7b8a9e;text-decoration:underline}
 <h2 class="section-title" id="changelog">更新内容</h2>
 <div class="release">
   <div class="rel-head">
+    <span class="rel-ver">v1.1.0</span>
+    <span class="rel-date">2026-12-03</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">新增</div><div class="txt">审计日志加了「主机」一列，可以按设备筛选。以前只知道「谁写了什么」，现在能看出是往哪台设备写的；导出的 CSV 也带主机。</div></div>
+    <div class="row"><div class="tag">新增</div><div class="txt">审计记录自动清理：超过 90 天的写入记录会定期删除，不占空间。</div></div>
+    <div class="row"><div class="tag">修复</div><div class="txt">三个点了没反应的地方：审计页导出 CSV、终端保存输出、连上 SSH 之后的终端。原因是代码里少引了函数，界面没报错所以看不出来。</div></div>
+    <div class="row"><div class="tag">变化</div><div class="txt">只读模式现在也拦截串口发送。以前只读只挡 Modbus/S7 写入和文件上传，串口发指令是放行的。</div></div>
+  </div>
+</div>
+<div class="release">
+  <div class="rel-head">
     <span class="rel-ver">v1.0.19</span>
     <span class="rel-date">2026-12-01</span>
-    <span class="rel-badge">当前版本</span>
+    
   </div>
   <div class="updates">
     <div class="row"><div class="tag">新增</div><div class="txt">终端可以显示每行的时间戳了（默认关，在终端下方点「时间戳」开关）。排障时能直接对上「这条报错是几点出现的」，也能和审计记录、设备日志对齐。</div></div>
@@ -275,24 +288,9 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <div class="row"><div class="tag">文档</div><div class="txt">用户手册（本页 SOP）补齐了本次新增的说明：私钥口令、终端链接、打包下载、批量删除、清除已保存的凭据。</div></div>
   </div>
 </div>
-<div class="release">
-  <div class="rel-head">
-    <span class="rel-ver">v1.0.17</span>
-    <span class="rel-date">2026-11-27</span>
-    
-  </div>
-  <div class="updates">
-    <div class="row"><div class="tag">新增</div><div class="txt">终端里的网址可以直接点了（只支持 http/https 链接），不用再手动复制。</div></div>
-    <div class="row"><div class="tag">新增</div><div class="txt">文件管理支持按 Ctrl / Shift 多选后「打包下载」，一次存成一个 zip，备份整个目录不用逐个点。</div></div>
-    <div class="row"><div class="tag">新增</div><div class="txt">连接记录支持勾选批量删除，攒了一堆测试记录可以一次清掉。</div></div>
-    <div class="row"><div class="tag">修复</div><div class="txt">已保存的密码和私钥口令以前删不掉（编辑时留空只会沿用）。现在编辑记录里可以勾「清除已保存的密码 / 口令」。</div></div>
-    <div class="row"><div class="tag">修复</div><div class="txt">关闭「新建主机」窗口后，上次填的密码和口令还留在输入框里，下次打开容易被误用。现在关闭即清空。</div></div>
-    <div class="row"><div class="tag">修复</div><div class="txt">导出的审计记录和 S7 地址表存在公式注入风险（以 = + @ 开头的值在 Excel 里会被当公式执行），已处理。</div></div>
-  </div>
-</div>
 
 <p style="text-align:center;margin:26px 0 10px">
-  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 57 个版本 →</a>
+  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 58 个版本 →</a>
 </p>
 
 <h2 class="section-title" id="usage">使用方法</h2>

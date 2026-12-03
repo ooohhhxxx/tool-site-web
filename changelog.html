@@ -85,13 +85,26 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <a class="link" href="./index.html#download">立即下载</a>
   </div>
 </nav>
-<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 57 个版本</span></div>
+<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 58 个版本</span></div>
 <div class="cl-body">
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.0</span>
+    <span class="rel-date">2026-12-03</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">新增</div><div class="txt">审计日志加了「主机」一列，可以按设备筛选。以前只知道「谁写了什么」，现在能看出是往哪台设备写的；导出的 CSV 也带主机。</div></div>
+    <div class="row"><div class="tag">新增</div><div class="txt">审计记录自动清理：超过 90 天的写入记录会定期删除，不占空间。</div></div>
+    <div class="row"><div class="tag">修复</div><div class="txt">三个点了没反应的地方：审计页导出 CSV、终端保存输出、连上 SSH 之后的终端。原因是代码里少引了函数，界面没报错所以看不出来。</div></div>
+    <div class="row"><div class="tag">变化</div><div class="txt">只读模式现在也拦截串口发送。以前只读只挡 Modbus/S7 写入和文件上传，串口发指令是放行的。</div></div>
+  </div>
+</div>
 <div class="release">
   <div class="rel-head">
     <span class="rel-ver">v1.0.19</span>
     <span class="rel-date">2026-12-01</span>
-    <span class="rel-badge">当前版本</span>
+    
   </div>
   <div class="updates">
     <div class="row"><div class="tag">新增</div><div class="txt">终端可以显示每行的时间戳了（默认关，在终端下方点「时间戳」开关）。排障时能直接对上「这条报错是几点出现的」，也能和审计记录、设备日志对齐。</div></div>
