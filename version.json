@@ -1,11 +1,11 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "date": "2026-12-04",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-web/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 23048477,
-  "sha256": "80c6720c68ab7df4eb0b325d0726e30dcd662e97fdb8a57bbdf5d65b58a12c46",
+  "size": 23047256,
+  "sha256": "7d6148eec77920dea21cac0cb7a458dd5a8148113e536ec962ea69dd69ed9881",
   "mirrors": [
     {
       "name": "Gitee 国内镜像（最新版）",
@@ -16,9 +16,9 @@
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.4",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-web/releases/download/v1.1.4/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.5",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-web/releases/download/v1.1.5/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.4：移除插件功能（导航 10→9 项）；修复 HTTP 历史/模板加载失败被伪装成空列表。"
+  "notes": "v1.1.5：设置页「软件更新」挪到「关于」旁边，界面更紧凑。"
 }
