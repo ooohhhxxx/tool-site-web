@@ -96,7 +96,7 @@ footer a{color:#7b8a9e;text-decoration:underline}
         <a class="btn" href="https://gitee.com/ooohhhxxx/tool-site-web/releases/download/latest/UltimateToolWeb-Setup.exe">立即免费下载</a>
         <a class="btn btn-doc" href="./SOP.html">查看操作手册</a>
       </div>
-      <p class="meta">版本 v1.1.3 · 2026-12-04 · Windows 10/11 x64 · 23 MB · 免费</p>
+      <p class="meta">版本 v1.1.4 · 2026-12-04 · Windows 10/11 x64 · 23 MB · 免费</p>
       <p class="mirror-tip"><strong>gitee 打不开？</strong>改用 <a href="https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe">备用下载</a>（GitHub Pages，同一安装包、同一 SHA256） ｜ 历史版本见 <a href="https://gitee.com/ooohhhxxx/tool-site-web/releases">Release 页</a>；版本清单见 <a href="./version.json">version.json</a>（含 SHA256 校验值）</p>
     </div>
     <div class="hero-shot">
@@ -254,9 +254,21 @@ footer a{color:#7b8a9e;text-decoration:underline}
 <h2 class="section-title" id="changelog">更新内容</h2>
 <div class="release">
   <div class="rel-head">
-    <span class="rel-ver">v1.1.3</span>
+    <span class="rel-ver">v1.1.4</span>
     <span class="rel-date">2026-12-04</span>
     <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">移除</div><div class="txt">去掉「插件」功能。左侧导航从 10 项变 9 项，原来的三个内置插件（Modbus 扫描 / 串口 HEX / SSH 批量命令）一并移除。</div></div>
+    <div class="row"><div class="tag">修复</div><div class="txt">HTTP 模块里请求历史和接口模板加载失败时，界面以前显示「还没有记录」——看着像被自己误删了。现在会明确提示读取失败，并保留原有列表。</div></div>
+    <div class="row"><div class="tag">说明</div><div class="txt">如果之前用「SSH 批量命令」给多台设备发同一条命令，这个能力随插件一起移除了，需要逐台操作，或者用「场景编排」把多台设备串成一步。</div></div>
+  </div>
+</div>
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.3</span>
+    <span class="rel-date">2026-12-04</span>
+    
   </div>
   <div class="updates">
     <div class="row"><div class="tag">修复</div><div class="txt">场景编排里的变量（如 ${n}）以前保存时会被改掉，强制变成默认值，跑出来的结果不对却不报错。现在原样保留，执行时才替换。</div></div>
@@ -278,19 +290,9 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <div class="row"><div class="tag">修复</div><div class="txt">深色主题设置以前存不下来——开关能拨、提示「已保存」，重启却回到浅色。</div></div>
   </div>
 </div>
-<div class="release">
-  <div class="rel-head">
-    <span class="rel-ver">v1.1.1</span>
-    <span class="rel-date">2026-12-03</span>
-    
-  </div>
-  <div class="updates">
-    <div class="row"><div class="tag">修复</div><div class="txt">桌面版所有「导出」都存不下文件：审计导出 CSV、终端保存输出、点位导出、SFTP 打包下载。界面上会提示「已导出」，但文件从来没落地。</div></div>
-  </div>
-</div>
 
 <p style="text-align:center;margin:26px 0 10px">
-  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 61 个版本 →</a>
+  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 62 个版本 →</a>
 </p>
 
 <h2 class="section-title" id="usage">使用方法</h2>
