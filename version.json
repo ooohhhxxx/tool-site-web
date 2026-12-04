@@ -1,11 +1,11 @@
 {
-  "version": "1.1.1",
-  "date": "2026-12-03",
+  "version": "1.1.2",
+  "date": "2026-12-04",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-web/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 23109161,
-  "sha256": "b4e6916088d936445e13eb02e4785a41d18c613127b7b041fae6a476f0ab5e8f",
+  "size": 23114074,
+  "sha256": "d78c496744cb720402594bdced2b0da9e1cfb47ca33cc577055f83d840c44251",
   "mirrors": [
     {
       "name": "Gitee 国内镜像（最新版）",
@@ -16,9 +16,9 @@
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.1",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-web/releases/download/v1.1.1/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.2",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-web/releases/download/v1.1.2/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.1：修复桌面版所有导出存不下文件的问题（审计 CSV / 终端日志 / 点位导出 / SFTP 打包）。"
+  "notes": "v1.1.2：深色主题不再有浅色块、空状态统一；修复深色主题设置存不下来。"
 }

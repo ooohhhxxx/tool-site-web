@@ -96,7 +96,7 @@ footer a{color:#7b8a9e;text-decoration:underline}
         <a class="btn" href="https://gitee.com/ooohhhxxx/tool-site-web/releases/download/latest/UltimateToolWeb-Setup.exe">立即免费下载</a>
         <a class="btn btn-doc" href="./SOP.html">查看操作手册</a>
       </div>
-      <p class="meta">版本 v1.1.1 · 2026-12-03 · Windows 10/11 x64 · 23 MB · 免费</p>
+      <p class="meta">版本 v1.1.2 · 2026-12-04 · Windows 10/11 x64 · 23 MB · 免费</p>
       <p class="mirror-tip"><strong>gitee 打不开？</strong>改用 <a href="https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe">备用下载</a>（GitHub Pages，同一安装包、同一 SHA256） ｜ 历史版本见 <a href="https://gitee.com/ooohhhxxx/tool-site-web/releases">Release 页</a>；版本清单见 <a href="./version.json">version.json</a>（含 SHA256 校验值）</p>
     </div>
     <div class="hero-shot">
@@ -254,9 +254,21 @@ footer a{color:#7b8a9e;text-decoration:underline}
 <h2 class="section-title" id="changelog">更新内容</h2>
 <div class="release">
   <div class="rel-head">
+    <span class="rel-ver">v1.1.2</span>
+    <span class="rel-date">2026-12-04</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">界面</div><div class="txt">深色主题不再有刺眼的浅色块。场景编排、审计、知识库三页的标签原来是写死的浅底，切到深色就变成白块。</div></div>
+    <div class="row"><div class="tag">界面</div><div class="txt">空状态统一：没有数据时 10 个页面都显示同样的提示样式，不再是有的空白、有的只有一行灰字。</div></div>
+    <div class="row"><div class="tag">修复</div><div class="txt">深色主题设置以前存不下来——开关能拨、提示「已保存」，重启却回到浅色。</div></div>
+  </div>
+</div>
+<div class="release">
+  <div class="rel-head">
     <span class="rel-ver">v1.1.1</span>
     <span class="rel-date">2026-12-03</span>
-    <span class="rel-badge">当前版本</span>
+    
   </div>
   <div class="updates">
     <div class="row"><div class="tag">修复</div><div class="txt">桌面版所有「导出」都存不下文件：审计导出 CSV、终端保存输出、点位导出、SFTP 打包下载。界面上会提示「已导出」，但文件从来没落地。</div></div>
@@ -275,21 +287,9 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <div class="row"><div class="tag">变化</div><div class="txt">只读模式现在也拦截串口发送。以前只读只挡 Modbus/S7 写入和文件上传，串口发指令是放行的。</div></div>
   </div>
 </div>
-<div class="release">
-  <div class="rel-head">
-    <span class="rel-ver">v1.0.19</span>
-    <span class="rel-date">2026-12-01</span>
-    
-  </div>
-  <div class="updates">
-    <div class="row"><div class="tag">新增</div><div class="txt">终端可以显示每行的时间戳了（默认关，在终端下方点「时间戳」开关）。排障时能直接对上「这条报错是几点出现的」，也能和审计记录、设备日志对齐。</div></div>
-    <div class="row"><div class="tag">新增</div><div class="txt">Modbus 和 S7 的值变化有了记录：每次跳变记下时间、地址、原值和新值，保留最近 200 条，可展开查看、清空、导出成 CSV。以前只闪一秒黄灯，错过就不知道哪个点跳了。</div></div>
-    <div class="row"><div class="tag">修复</div><div class="txt">上一版的时间戳开关点不动——原因是变量没在页面里声明，导致整个 SSH 页面都不显示。已修复。</div></div>
-  </div>
-</div>
 
 <p style="text-align:center;margin:26px 0 10px">
-  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 59 个版本 →</a>
+  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 60 个版本 →</a>
 </p>
 
 <h2 class="section-title" id="usage">使用方法</h2>
