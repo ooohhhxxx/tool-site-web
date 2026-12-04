@@ -96,7 +96,7 @@ footer a{color:#7b8a9e;text-decoration:underline}
         <a class="btn" href="https://gitee.com/ooohhhxxx/tool-site-web/releases/download/latest/UltimateToolWeb-Setup.exe">立即免费下载</a>
         <a class="btn btn-doc" href="./SOP.html">查看操作手册</a>
       </div>
-      <p class="meta">版本 v1.1.2 · 2026-12-04 · Windows 10/11 x64 · 23 MB · 免费</p>
+      <p class="meta">版本 v1.1.3 · 2026-12-04 · Windows 10/11 x64 · 23 MB · 免费</p>
       <p class="mirror-tip"><strong>gitee 打不开？</strong>改用 <a href="https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe">备用下载</a>（GitHub Pages，同一安装包、同一 SHA256） ｜ 历史版本见 <a href="https://gitee.com/ooohhhxxx/tool-site-web/releases">Release 页</a>；版本清单见 <a href="./version.json">version.json</a>（含 SHA256 校验值）</p>
     </div>
     <div class="hero-shot">
@@ -254,9 +254,23 @@ footer a{color:#7b8a9e;text-decoration:underline}
 <h2 class="section-title" id="changelog">更新内容</h2>
 <div class="release">
   <div class="rel-head">
-    <span class="rel-ver">v1.1.2</span>
+    <span class="rel-ver">v1.1.3</span>
     <span class="rel-date">2026-12-04</span>
     <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">修复</div><div class="txt">场景编排里的变量（如 ${n}）以前保存时会被改掉，强制变成默认值，跑出来的结果不对却不报错。现在原样保留，执行时才替换。</div></div>
+    <div class="row"><div class="tag">修复</div><div class="txt">打包下载超过 500 个文件时，以前会静默只打前 500 个还提示「成功」。现在会明确告诉你超限，请分批打包。</div></div>
+    <div class="row"><div class="tag">修复</div><div class="txt">SFTP 里按 Shift 多选从来没生效过；打包下载现在能取消；Modbus 不再接受小数地址和超过 65535 的地址。</div></div>
+    <div class="row"><div class="tag">修复</div><div class="txt">终端行时间戳：同一行分几次到达时会冒出多个时间戳；切换标签后时间戳全丢。</div></div>
+    <div class="row"><div class="tag">提醒</div><div class="txt">这三处行为变了：打包超 500 项会失败（原来「成功」但少文件）、Modbus 越界地址会被拒绝、终端日志会带时间戳。</div></div>
+  </div>
+</div>
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.2</span>
+    <span class="rel-date">2026-12-04</span>
+    
   </div>
   <div class="updates">
     <div class="row"><div class="tag">界面</div><div class="txt">深色主题不再有刺眼的浅色块。场景编排、审计、知识库三页的标签原来是写死的浅底，切到深色就变成白块。</div></div>
@@ -274,22 +288,9 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <div class="row"><div class="tag">修复</div><div class="txt">桌面版所有「导出」都存不下文件：审计导出 CSV、终端保存输出、点位导出、SFTP 打包下载。界面上会提示「已导出」，但文件从来没落地。</div></div>
   </div>
 </div>
-<div class="release">
-  <div class="rel-head">
-    <span class="rel-ver">v1.1.0</span>
-    <span class="rel-date">2026-12-03</span>
-    
-  </div>
-  <div class="updates">
-    <div class="row"><div class="tag">新增</div><div class="txt">审计日志加了「主机」一列，可以按设备筛选。以前只知道「谁写了什么」，现在能看出是往哪台设备写的；导出的 CSV 也带主机。</div></div>
-    <div class="row"><div class="tag">新增</div><div class="txt">审计记录自动清理：超过 90 天的写入记录会定期删除，不占空间。</div></div>
-    <div class="row"><div class="tag">修复</div><div class="txt">三个点了没反应的地方：审计页导出 CSV、终端保存输出、连上 SSH 之后的终端。原因是代码里少引了函数，界面没报错所以看不出来。</div></div>
-    <div class="row"><div class="tag">变化</div><div class="txt">只读模式现在也拦截串口发送。以前只读只挡 Modbus/S7 写入和文件上传，串口发指令是放行的。</div></div>
-  </div>
-</div>
 
 <p style="text-align:center;margin:26px 0 10px">
-  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 60 个版本 →</a>
+  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 61 个版本 →</a>
 </p>
 
 <h2 class="section-title" id="usage">使用方法</h2>

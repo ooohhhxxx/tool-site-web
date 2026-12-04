@@ -85,13 +85,27 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <a class="link" href="./index.html#download">立即下载</a>
   </div>
 </nav>
-<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 60 个版本</span></div>
+<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 61 个版本</span></div>
 <div class="cl-body">
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.3</span>
+    <span class="rel-date">2026-12-04</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">修复</div><div class="txt">场景编排里的变量（如 ${n}）以前保存时会被改掉，强制变成默认值，跑出来的结果不对却不报错。现在原样保留，执行时才替换。</div></div>
+    <div class="row"><div class="tag">修复</div><div class="txt">打包下载超过 500 个文件时，以前会静默只打前 500 个还提示「成功」。现在会明确告诉你超限，请分批打包。</div></div>
+    <div class="row"><div class="tag">修复</div><div class="txt">SFTP 里按 Shift 多选从来没生效过；打包下载现在能取消；Modbus 不再接受小数地址和超过 65535 的地址。</div></div>
+    <div class="row"><div class="tag">修复</div><div class="txt">终端行时间戳：同一行分几次到达时会冒出多个时间戳；切换标签后时间戳全丢。</div></div>
+    <div class="row"><div class="tag">提醒</div><div class="txt">这三处行为变了：打包超 500 项会失败（原来「成功」但少文件）、Modbus 越界地址会被拒绝、终端日志会带时间戳。</div></div>
+  </div>
+</div>
 <div class="release">
   <div class="rel-head">
     <span class="rel-ver">v1.1.2</span>
     <span class="rel-date">2026-12-04</span>
-    <span class="rel-badge">当前版本</span>
+    
   </div>
   <div class="updates">
     <div class="row"><div class="tag">界面</div><div class="txt">深色主题不再有刺眼的浅色块。场景编排、审计、知识库三页的标签原来是写死的浅底，切到深色就变成白块。</div></div>
