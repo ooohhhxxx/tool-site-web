@@ -1,11 +1,11 @@
 {
-  "version": "1.1.6",
-  "date": "2026-12-07",
+  "version": "1.1.7",
+  "date": "2026-12-11",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-web/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 23054092,
-  "sha256": "89db8fcae41a007151a037963c7a940c5215d2002173f29f4c1f851d336544ea",
+  "size": 23052705,
+  "sha256": "f7abbda71b72618fcd503b97a895fae548b38ecd2e2561dc0a0dbdbaab5d011c",
   "mirrors": [
     {
       "name": "Gitee 国内镜像（最新版）",
@@ -16,9 +16,9 @@
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.6",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-web/releases/download/v1.1.6/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.7",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-web/releases/download/v1.1.7/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.6：修复更新安装后不主动断开 SSH 会话；文档与测试基础设施对齐。"
+  "notes": "v1.1.7：加 CSP 内容安全策略；更新安装的退出收尾改为可注入并在测试中验证；补接口模板测试。"
 }

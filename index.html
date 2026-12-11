@@ -96,7 +96,7 @@ footer a{color:#7b8a9e;text-decoration:underline}
         <a class="btn" href="https://gitee.com/ooohhhxxx/tool-site-web/releases/download/latest/UltimateToolWeb-Setup.exe">立即免费下载</a>
         <a class="btn btn-doc" href="./SOP.html">查看操作手册</a>
       </div>
-      <p class="meta">版本 v1.1.6 · 2026-12-07 · Windows 10/11 x64 · 23 MB · 免费</p>
+      <p class="meta">版本 v1.1.7 · 2026-12-11 · Windows 10/11 x64 · 23 MB · 免费</p>
       <p class="mirror-tip"><strong>gitee 打不开？</strong>改用 <a href="https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe">备用下载</a>（GitHub Pages，同一安装包、同一 SHA256） ｜ 历史版本见 <a href="https://gitee.com/ooohhhxxx/tool-site-web/releases">Release 页</a>；版本清单见 <a href="./version.json">version.json</a>（含 SHA256 校验值）</p>
     </div>
     <div class="hero-shot">
@@ -254,9 +254,21 @@ footer a{color:#7b8a9e;text-decoration:underline}
 <h2 class="section-title" id="changelog">更新内容</h2>
 <div class="release">
   <div class="rel-head">
+    <span class="rel-ver">v1.1.7</span>
+    <span class="rel-date">2026-12-11</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">安全</div><div class="txt">给页面加上内容安全策略（CSP）。界面上看不出变化，作用是万一有内容被注入，也限制它只能加载本程序自己的脚本，不能往外连。</div></div>
+    <div class="row"><div class="tag">内测</div><div class="txt">重构了「安装更新后断开设备连接」那段：原来它反向依赖主程序内部状态，现在改为由调用方注入收尾动作，这条路径终于能被测试覆盖。</div></div>
+    <div class="row"><div class="tag">修复</div><div class="txt">接口模板（海康 RCS-2000）此前没有任何测试，现已补上结构和端点校验。</div></div>
+  </div>
+</div>
+<div class="release">
+  <div class="rel-head">
     <span class="rel-ver">v1.1.6</span>
     <span class="rel-date">2026-12-07</span>
-    <span class="rel-badge">当前版本</span>
+    
   </div>
   <div class="updates">
     <div class="row"><div class="tag">修复</div><div class="txt">点「立即安装」更新后，程序不再主动断开 SSH 会话的问题。原来那段清理代码里还引着已删除的插件模块，抛出的错误被吞掉，连断连接也一起跳过了，设备要等 TCP 超时才释放。</div></div>
@@ -272,21 +284,9 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <div class="row"><div class="tag">界面</div><div class="txt">设置页的「软件更新」挪到「关于」旁边。原来它跨整行铺在最下面，而「关于」只占左半边、右侧空一大片，看着头重脚轻。</div></div>
   </div>
 </div>
-<div class="release">
-  <div class="rel-head">
-    <span class="rel-ver">v1.1.4</span>
-    <span class="rel-date">2026-12-04</span>
-    
-  </div>
-  <div class="updates">
-    <div class="row"><div class="tag">移除</div><div class="txt">去掉「插件」功能。左侧导航从 10 项变 9 项，原来的三个内置插件（Modbus 扫描 / 串口 HEX / SSH 批量命令）一并移除。</div></div>
-    <div class="row"><div class="tag">修复</div><div class="txt">HTTP 模块里请求历史和接口模板加载失败时，界面以前显示「还没有记录」——看着像被自己误删了。现在会明确提示读取失败，并保留原有列表。</div></div>
-    <div class="row"><div class="tag">说明</div><div class="txt">如果之前用「SSH 批量命令」给多台设备发同一条命令，这个能力随插件一起移除了，需要逐台操作，或者用「场景编排」把多台设备串成一步。</div></div>
-  </div>
-</div>
 
 <p style="text-align:center;margin:26px 0 10px">
-  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 64 个版本 →</a>
+  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 65 个版本 →</a>
 </p>
 
 <h2 class="section-title" id="usage">使用方法</h2>

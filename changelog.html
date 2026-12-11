@@ -85,13 +85,25 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <a class="link" href="./index.html#download">立即下载</a>
   </div>
 </nav>
-<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 64 个版本</span></div>
+<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 65 个版本</span></div>
 <div class="cl-body">
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.7</span>
+    <span class="rel-date">2026-12-11</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">安全</div><div class="txt">给页面加上内容安全策略（CSP）。界面上看不出变化，作用是万一有内容被注入，也限制它只能加载本程序自己的脚本，不能往外连。</div></div>
+    <div class="row"><div class="tag">内测</div><div class="txt">重构了「安装更新后断开设备连接」那段：原来它反向依赖主程序内部状态，现在改为由调用方注入收尾动作，这条路径终于能被测试覆盖。</div></div>
+    <div class="row"><div class="tag">修复</div><div class="txt">接口模板（海康 RCS-2000）此前没有任何测试，现已补上结构和端点校验。</div></div>
+  </div>
+</div>
 <div class="release">
   <div class="rel-head">
     <span class="rel-ver">v1.1.6</span>
     <span class="rel-date">2026-12-07</span>
-    <span class="rel-badge">当前版本</span>
+    
   </div>
   <div class="updates">
     <div class="row"><div class="tag">修复</div><div class="txt">点「立即安装」更新后，程序不再主动断开 SSH 会话的问题。原来那段清理代码里还引着已删除的插件模块，抛出的错误被吞掉，连断连接也一起跳过了，设备要等 TCP 超时才释放。</div></div>
