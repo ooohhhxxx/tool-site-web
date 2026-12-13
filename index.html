@@ -96,7 +96,7 @@ footer a{color:#7b8a9e;text-decoration:underline}
         <a class="btn" href="https://gitee.com/ooohhhxxx/tool-site-web/releases/download/latest/UltimateToolWeb-Setup.exe">立即免费下载</a>
         <a class="btn btn-doc" href="./SOP.html">查看操作手册</a>
       </div>
-      <p class="meta">版本 v1.1.8 · 2026-12-13 · Windows 10/11 x64 · 23 MB · 免费</p>
+      <p class="meta">版本 v1.1.9 · 2026-12-13 · Windows 10/11 x64 · 23 MB · 免费</p>
       <p class="mirror-tip"><strong>gitee 打不开？</strong>改用 <a href="https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe">备用下载</a>（GitHub Pages，同一安装包、同一 SHA256） ｜ 历史版本见 <a href="https://gitee.com/ooohhhxxx/tool-site-web/releases">Release 页</a>；版本清单见 <a href="./version.json">version.json</a>（含 SHA256 校验值）</p>
     </div>
     <div class="hero-shot">
@@ -254,9 +254,20 @@ footer a{color:#7b8a9e;text-decoration:underline}
 <h2 class="section-title" id="changelog">更新内容</h2>
 <div class="release">
   <div class="rel-head">
-    <span class="rel-ver">v1.1.8</span>
+    <span class="rel-ver">v1.1.9</span>
     <span class="rel-date">2026-12-13</span>
     <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">修复</div><div class="txt">发版流程加固：安装包里「页面引用的脚本是否真的在包内」现在会被检查。上一版出现的白屏，就是这类「包体积对得上、内容却缺件」的问题。</div></div>
+    <div class="row"><div class="tag">内测</div><div class="txt">打包前强制清空前端产物目录，从空目录开始构建；被代码有意忽略的异常也会在调试日志里留一条记录，方便定位现场问题。</div></div>
+  </div>
+</div>
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.8</span>
+    <span class="rel-date">2026-12-13</span>
+    
   </div>
   <div class="updates">
     <div class="row"><div class="tag">修复</div><div class="txt">修复 v1.1.7 打开后整窗白屏。原因是那次的安装包里，页面引用的脚本文件没有被正确打进去，浏览器拿到 404 后什么都没渲染。</div></div>
@@ -275,19 +286,9 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <div class="row"><div class="tag">修复</div><div class="txt">接口模板（海康 RCS-2000）此前没有任何测试，现已补上结构和端点校验。</div></div>
   </div>
 </div>
-<div class="release">
-  <div class="rel-head">
-    <span class="rel-ver">v1.1.6</span>
-    <span class="rel-date">2026-12-07</span>
-    
-  </div>
-  <div class="updates">
-    <div class="row"><div class="tag">修复</div><div class="txt">点「立即安装」更新后，程序不再主动断开 SSH 会话的问题。原来那段清理代码里还引着已删除的插件模块，抛出的错误被吞掉，连断连接也一起跳过了，设备要等 TCP 超时才释放。</div></div>
-  </div>
-</div>
 
 <p style="text-align:center;margin:26px 0 10px">
-  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 66 个版本 →</a>
+  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 67 个版本 →</a>
 </p>
 
 <h2 class="section-title" id="usage">使用方法</h2>

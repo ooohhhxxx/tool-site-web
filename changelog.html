@@ -85,13 +85,24 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <a class="link" href="./index.html#download">立即下载</a>
   </div>
 </nav>
-<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 66 个版本</span></div>
+<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 67 个版本</span></div>
 <div class="cl-body">
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.9</span>
+    <span class="rel-date">2026-12-13</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">修复</div><div class="txt">发版流程加固：安装包里「页面引用的脚本是否真的在包内」现在会被检查。上一版出现的白屏，就是这类「包体积对得上、内容却缺件」的问题。</div></div>
+    <div class="row"><div class="tag">内测</div><div class="txt">打包前强制清空前端产物目录，从空目录开始构建；被代码有意忽略的异常也会在调试日志里留一条记录，方便定位现场问题。</div></div>
+  </div>
+</div>
 <div class="release">
   <div class="rel-head">
     <span class="rel-ver">v1.1.8</span>
     <span class="rel-date">2026-12-13</span>
-    <span class="rel-badge">当前版本</span>
+    
   </div>
   <div class="updates">
     <div class="row"><div class="tag">修复</div><div class="txt">修复 v1.1.7 打开后整窗白屏。原因是那次的安装包里，页面引用的脚本文件没有被正确打进去，浏览器拿到 404 后什么都没渲染。</div></div>
