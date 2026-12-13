@@ -1,11 +1,11 @@
 {
-  "version": "1.1.7",
-  "date": "2026-12-11",
+  "version": "1.1.8",
+  "date": "2026-12-13",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-web/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 23052705,
-  "sha256": "f7abbda71b72618fcd503b97a895fae548b38ecd2e2561dc0a0dbdbaab5d011c",
+  "size": 23056025,
+  "sha256": "e7dfe307ec9cca6eb79908b16274a2078166ea74f9cd6dec08f114f339ecd16e",
   "mirrors": [
     {
       "name": "Gitee 国内镜像（最新版）",
@@ -16,9 +16,9 @@
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.7",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-web/releases/download/v1.1.7/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.8",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-web/releases/download/v1.1.8/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.7：加 CSP 内容安全策略；更新安装的退出收尾改为可注入并在测试中验证；补接口模板测试。"
+  "notes": "v1.1.8：修复 v1.1.7 打开白屏（安装包内脚本文件缺失）；发版校验增加包内资源一致性检查。"
 }
