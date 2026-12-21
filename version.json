@@ -3,17 +3,21 @@
   "date": "2026-12-20",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
-  "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe",
-  "size": 22292405,
-  "sha256": "c8b47591bd9bae96edb6c0173820f3da55301c4a36796aa11762d2ff2a12df9f",
+  "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe",
+  "size": 22293179,
+  "sha256": "3295e88a21166243527764cd0c5605b56c0dfd7e8e7ccad025452ac0742d9c0c",
   "mirrors": [
     {
-      "name": "GitHub Pages 镜像（推荐）",
-      "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 国内直下（推荐）",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "GitHub 仓库直链",
-      "url": "https://github.com/ooohhhxxx/tool-site-mirror/raw/main/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.10",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.10/UltimateToolWeb-Setup.exe"
+    },
+    {
+      "name": "GitHub Pages 备用镜像",
+      "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     }
   ],
   "notes": "v1.1.10：修复桌面版导出/下载无反应；修复底部状态栏提示不显示；HTTP 历史回填带主机；串口未选端口有提示；场景菜单置灰说明原因；轻提示停留时间加长。"
