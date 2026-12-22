@@ -96,7 +96,7 @@ footer a{color:#7b8a9e;text-decoration:underline}
         <a class="btn" href="https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe">立即免费下载（Gitee 国内直链）</a>
         <a class="btn btn-doc" href="./SOP.html">查看操作手册</a>
       </div>
-      <p class="meta">版本 v1.1.12 · 2026-12-22 · Windows 10/11 x64 · 22 MB · 免费</p>
+      <p class="meta">版本 v1.1.13 · 2026-12-22 · Windows 10/11 x64 · 23 MB · 免费</p>
       <p class="mirror-tip"><strong>备用下载：</strong><a href="https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe">GitHub Pages 镜像</a>（同一安装包、同一 SHA256；GitHub 访问慢时请用上面的 Gitee 直链） ｜ 旧版客户端可自动检查到本次更新；版本清单见 <a href="./version.json">version.json</a>（含 SHA256 校验值）</p>
     </div>
     <div class="hero-shot">
@@ -254,9 +254,21 @@ footer a{color:#7b8a9e;text-decoration:underline}
 <h2 class="section-title" id="changelog">更新内容</h2>
 <div class="release">
   <div class="rel-head">
-    <span class="rel-ver">v1.1.12</span>
+    <span class="rel-ver">v1.1.13</span>
     <span class="rel-date">2026-12-22</span>
     <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">优化</div><div class="txt">全部业务数据统一迁到本地 SQLite 数据库（设置、连接记录、知识库、场景、HTTP 表单/历史、场景运行记录、审计日志）：单条写入约 0.3~0.8ms，不再整文件重写 + fsync；审计日志过滤/分页/统计全部走 SQL；旧版 JSON/JSONL 数据首次启动自动导入并改名为 *.pre-sqlite.bak 保留备份。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">HTTP 历史 6.9→0.3ms/次、设置保存 7.0→0.8ms/次、场景运行落库 0.8ms/次、审计写入 70.5→0.3ms/次；日志页查询 400→3.2ms/次。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">桌面壳新增环境变量 UTW_WEBVIEW_DEBUG_PORT：设置后为 WebView2 开启本机远程调试端口，便于排障与自动化测试。</div></div>
+    <div class="row"><div class="tag">升级</div><div class="txt">版本号升至 v1.1.13：旧版客户端在「设置 → 检查更新」中可直接发现并下载安装本版本。</div></div>
+  </div>
+</div>
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.12</span>
+    <span class="rel-date">2026-12-22</span>
   </div>
   <div class="updates">
     <div class="row"><div class="tag">优化</div><div class="txt">审计日志改为追加式 JSONL 存储：写入不再每次重写整个日志文件（5000 条时单次写入 70ms→约 2ms），日志页查询由 400ms 降到约 1.4ms；历史 audit_logs.json 首次启动自动迁移并保留 .bak 备份。</div></div>
@@ -327,7 +339,7 @@ footer a{color:#7b8a9e;text-decoration:underline}
 </div>
 
 <p style="text-align:center;margin:26px 0 10px">
-  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 70 个版本 →</a>
+  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 71 个版本 →</a>
 </p>
 
 <h2 class="section-title" id="usage">使用方法</h2>

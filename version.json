@@ -1,24 +1,24 @@
 {
-  "version": "1.1.12",
+  "version": "1.1.13",
   "date": "2026-12-22",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 22309034,
-  "sha256": "fa86debaed426b6442a78e3b965068c4a14707835cc1073088c82f6f4497f6e5",
+  "size": 23017953,
+  "sha256": "d8e43edcb7738fdae0bccd09f0c687b701d15e8b365ea6f7b86a400297ec811c",
   "mirrors": [
     {
       "name": "Gitee 国内直下（推荐）",
       "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.12",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.12/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.13",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.13/UltimateToolWeb-Setup.exe"
     },
     {
       "name": "GitHub Pages 备用镜像",
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.12：审计日志改为追加式 JSONL 存储（写入 70ms→2ms，日志页查询 400ms→1.4ms，旧数据自动迁移并保留备份）；清理入口文件冗余导入。"
+  "notes": "v1.1.13：数据统一迁移到 SQLite（设置/连接记录/知识库/场景/HTTP 历史/运行记录/审计日志），写入不再整文件重写（HTTP 历史 6.9ms→0.3ms、设置保存 7.0ms→0.8ms、审计写入 70.5ms→0.3ms），旧 JSON/JSONL 自动导入并保留备份；桌面壳支持 UTW_WEBVIEW_DEBUG_PORT 远程调试。"
 }
