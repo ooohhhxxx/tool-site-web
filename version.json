@@ -1,24 +1,24 @@
 {
-  "version": "1.1.11",
+  "version": "1.1.12",
   "date": "2026-12-22",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 22305321,
-  "sha256": "46bae95a7aedd5b57fd0776b241afc14d4bce980acd8b7a3f6c52f48ae269a05",
+  "size": 22309034,
+  "sha256": "fa86debaed426b6442a78e3b965068c4a14707835cc1073088c82f6f4497f6e5",
   "mirrors": [
     {
       "name": "Gitee 国内直下（推荐）",
       "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.11",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.11/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.12",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.12/UltimateToolWeb-Setup.exe"
     },
     {
       "name": "GitHub Pages 备用镜像",
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.11：连接记录密码改用 Windows DPAPI 加密存储（旧明文自动迁移）；检查更新并发探测更新源、超时更短；SFTP 下载改为线程池流式读取；存储与审计写入优化；后端路由按领域拆分。"
+  "notes": "v1.1.12：审计日志改为追加式 JSONL 存储（写入 70ms→2ms，日志页查询 400ms→1.4ms，旧数据自动迁移并保留备份）；清理入口文件冗余导入。"
 }

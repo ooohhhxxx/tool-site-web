@@ -85,13 +85,24 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <a class="link" href="./index.html#download">立即下载</a>
   </div>
 </nav>
-<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 69 个版本</span></div>
+<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 70 个版本</span></div>
 <div class="cl-body">
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.12</span>
+    <span class="rel-date">2026-12-22</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">优化</div><div class="txt">审计日志改为追加式 JSONL 存储：写入不再每次重写整个日志文件（5000 条时单次写入 70ms→约 2ms），日志页查询由 400ms 降到约 1.4ms；历史 audit_logs.json 首次启动自动迁移并保留 .bak 备份。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">清理后端入口多余导入；新增 JSONL 存储、压缩与旧数据迁移单元测试。</div></div>
+    <div class="row"><div class="tag">升级</div><div class="txt">版本号升至 v1.1.12：旧版客户端在「设置 → 检查更新」中可直接发现并下载安装本版本。</div></div>
+  </div>
+</div>
 <div class="release">
   <div class="rel-head">
     <span class="rel-ver">v1.1.11</span>
     <span class="rel-date">2026-12-22</span>
-    <span class="rel-badge">当前版本</span>
   </div>
   <div class="updates">
     <div class="row"><div class="tag fix">安全</div><div class="txt">连接记录里的密码与密钥口令改为 Windows DPAPI 加密保存（绑定当前 Windows 用户）；旧版本留下的明文记录首次启动自动迁移，导出/备份仍不含密码。</div></div>
