@@ -1,24 +1,24 @@
 {
-  "version": "1.1.13",
-  "date": "2026-12-22",
+  "version": "1.1.14",
+  "date": "2026-12-23",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 23017953,
-  "sha256": "d8e43edcb7738fdae0bccd09f0c687b701d15e8b365ea6f7b86a400297ec811c",
+  "size": 23020920,
+  "sha256": "6faaa3029439cfdeda37293b44fd93ec296d1b537ffa647c23bd7931a4634014",
   "mirrors": [
     {
       "name": "Gitee 国内直下（推荐）",
       "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.13",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.13/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.14",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.14/UltimateToolWeb-Setup.exe"
     },
     {
       "name": "GitHub Pages 备用镜像",
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.13：数据统一迁移到 SQLite（设置/连接记录/知识库/场景/HTTP 历史/运行记录/审计日志），写入不再整文件重写（HTTP 历史 6.9ms→0.3ms、设置保存 7.0ms→0.8ms、审计写入 70.5ms→0.3ms），旧 JSON/JSONL 自动导入并保留备份；桌面壳支持 UTW_WEBVIEW_DEBUG_PORT 远程调试。"
+  "notes": "v1.1.14：放宽检查更新超时（读超时 5s→12s，弱网/Gitee 慢时不再误报超时失败）；受限沙箱环境下桌面壳自动追加 --no-sandbox，修复 WebView2 白屏。"
 }

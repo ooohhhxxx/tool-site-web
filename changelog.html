@@ -85,13 +85,24 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <a class="link" href="./index.html#download">立即下载</a>
   </div>
 </nav>
-<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 71 个版本</span></div>
+<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 72 个版本</span></div>
 <div class="cl-body">
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.14</span>
+    <span class="rel-date">2026-12-23</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag fix">修复</div><div class="txt">弱网或镜像响应慢时「检查更新」不再误报「请求超时」：更新清单读取超时由 5 秒放宽到 12 秒（连接超时仍 2.5 秒、多源并发探测），Gitee 较慢时也能正常返回结果。</div></div>
+    <div class="row"><div class="tag fix">修复</div><div class="txt">在受限沙箱/虚拟化环境启动桌面版时，WebView2 可能出现白屏或导航挂起：桌面壳检测到沙箱环境会自动为 WebView2 追加 --no-sandbox（普通桌面环境不启用，保持沙箱开启）。</div></div>
+    <div class="row"><div class="tag">升级</div><div class="txt">版本号升至 v1.1.14：旧版客户端在「设置 → 检查更新」中可直接发现并下载安装本版本。</div></div>
+  </div>
+</div>
 <div class="release">
   <div class="rel-head">
     <span class="rel-ver">v1.1.13</span>
     <span class="rel-date">2026-12-22</span>
-    <span class="rel-badge">当前版本</span>
   </div>
   <div class="updates">
     <div class="row"><div class="tag">优化</div><div class="txt">全部业务数据统一迁到本地 SQLite 数据库（设置、连接记录、知识库、场景、HTTP 表单/历史、场景运行记录、审计日志）：单条写入约 0.3~0.8ms，不再整文件重写 + fsync；审计日志过滤/分页/统计全部走 SQL；旧版 JSON/JSONL 数据首次启动自动导入并改名为 *.pre-sqlite.bak 保留备份。</div></div>
