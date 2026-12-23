@@ -85,13 +85,27 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <a class="link" href="./index.html#download">立即下载</a>
   </div>
 </nav>
-<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 72 个版本</span></div>
+<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 73 个版本</span></div>
 <div class="cl-body">
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.15</span>
+    <span class="rel-date">2026-12-23</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">优化</div><div class="txt">在线更新：点「立即安装」后静默完成安装并自动重启，不再需要手动点完安装向导；下载支持断点续传（弱网中断后从断点继续）与失败自动重试；优先使用上次成功的更新源，检查更快。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">单实例保护：重复双击桌面图标不再多开，第二个实例会激活已有窗口到前台；关闭窗口后自动执行数据库 WAL checkpoint，不再残留 -wal/-shm 文件。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">运行日志：运行信息实时写入 ultimatetool_web.log（单个 2MB、保留 3 份轮转），desktop.log 也有大小上限；「打开日志」不再只有占位行。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">备份更完整：「导出配置」补全知识库、场景、HTTP 历史、运行记录与审计日志（仍不含明文密码）；设置页新增「备份数据库」按钮，可下载整库 SQLite 快照（密码为 DPAPI 密文，换机或换 Windows 用户后需重新录入）。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">SFTP 下载统一走系统另存为（大文件/小文件行为一致）；「打开官网」打不开时给出提示；受限环境新增 UTW_WEBVIEW_NO_SANDBOX 环境变量可显式控制 WebView2 沙箱开关。</div></div>
+    <div class="row"><div class="tag">升级</div><div class="txt">版本号升至 v1.1.15：旧版客户端在「设置 → 检查更新」中可直接发现并下载安装本版本。</div></div>
+  </div>
+</div>
 <div class="release">
   <div class="rel-head">
     <span class="rel-ver">v1.1.14</span>
     <span class="rel-date">2026-12-23</span>
-    <span class="rel-badge">当前版本</span>
   </div>
   <div class="updates">
     <div class="row"><div class="tag fix">修复</div><div class="txt">弱网或镜像响应慢时「检查更新」不再误报「请求超时」：更新清单读取超时由 5 秒放宽到 12 秒（连接超时仍 2.5 秒、多源并发探测），Gitee 较慢时也能正常返回结果。</div></div>

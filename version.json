@@ -1,24 +1,24 @@
 {
-  "version": "1.1.14",
+  "version": "1.1.15",
   "date": "2026-12-23",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 23020920,
-  "sha256": "6faaa3029439cfdeda37293b44fd93ec296d1b537ffa647c23bd7931a4634014",
+  "size": 23042915,
+  "sha256": "aac9def4ab363b2bad553243a0409eba2622a2e45efc12677497fd1fffd4a2bf",
   "mirrors": [
     {
       "name": "Gitee 国内直下（推荐）",
       "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.14",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.14/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.15",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.15/UltimateToolWeb-Setup.exe"
     },
     {
       "name": "GitHub Pages 备用镜像",
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.14：放宽检查更新超时（读超时 5s→12s，弱网/Gitee 慢时不再误报超时失败）；受限沙箱环境下桌面壳自动追加 --no-sandbox，修复 WebView2 白屏。"
+  "notes": "v1.1.15：在线更新支持静默升级（一次点击自动安装并重启、断点续传与失败重试、优先使用上次可用的更新源）；单实例保护；运行日志实时写入并自动轮转；退出时清理 WAL；备份补全并可下载整库 SQLite 快照；SFTP 下载行为统一；官网打不开时给出提示；新增 UTW_WEBVIEW_NO_SANDBOX 开关。"
 }

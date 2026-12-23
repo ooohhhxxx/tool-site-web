@@ -278,6 +278,7 @@ code{background:#e2e8f0;padding:2px 6px;border-radius:4px;font-family:Consolas,m
 <h2>十七、版本记录</h2>
 <table>
   <tr><th>版本</th><th>日期</th><th>主要内容</th></tr>
+  <tr><td>V1.1.15</td><td>2026-12-23</td><td>v1.1.15：在线更新支持静默升级（一次点击自动安装并重启、断点续传与失败重试、优先源缓存）；单实例保护；运行日志实时写入并轮转；退出时 WAL checkpoint；完整备份 + 整库 SQLite 快照下载；SFTP 下载统一走系统另存为；官网失败提示；新增 UTW_WEBVIEW_NO_SANDBOX 开关；版本号升至 1.1.15。</td></tr>
   <tr><td>V1.1.14</td><td>2026-12-23</td><td>v1.1.14：检查更新读超时 5s→12s（弱网/Gitee 慢时不再误报超时失败）；受限沙箱环境自动为 WebView2 追加 --no-sandbox，修复桌面版白屏；版本号升至 1.1.14。</td></tr>
   <tr><td>V1.1.13</td><td>2026-12-22</td><td>v1.1.13：数据统一迁 SQLite（设置/记录/知识库/场景/HTTP 历史/运行记录/审计日志），写入不再整文件重写；旧 JSON/JSONL 首次启动自动导入并保留 *.pre-sqlite.bak；桌面壳新增 UTW_WEBVIEW_DEBUG_PORT 远程调试环境变量；版本号升至 1.1.13。</td></tr>
   <tr><td>V1.1.12</td><td>2026-12-22</td><td>v1.1.12：审计日志改为追加式 JSONL 存储（写入 70ms→2ms，日志页查询 400ms→1.4ms，旧 audit_logs.json 自动迁移并保留备份）；清理入口文件冗余导入；新增 JSONL 存储/压缩/迁移单测；版本号升至 1.1.12。</td></tr>

@@ -96,7 +96,7 @@ footer a{color:#7b8a9e;text-decoration:underline}
         <a class="btn" href="https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe">立即免费下载（Gitee 国内直链）</a>
         <a class="btn btn-doc" href="./SOP.html">查看操作手册</a>
       </div>
-      <p class="meta">版本 v1.1.14 · 2026-12-23 · Windows 10/11 x64 · 23 MB · 免费</p>
+      <p class="meta">版本 v1.1.15 · 2026-12-23 · Windows 10/11 x64 · 23 MB · 免费</p>
       <p class="mirror-tip"><strong>备用下载：</strong><a href="https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe">GitHub Pages 镜像</a>（同一安装包、同一 SHA256；GitHub 访问慢时请用上面的 Gitee 直链） ｜ 旧版客户端可自动检查到本次更新；版本清单见 <a href="./version.json">version.json</a>（含 SHA256 校验值）</p>
     </div>
     <div class="hero-shot">
@@ -254,9 +254,23 @@ footer a{color:#7b8a9e;text-decoration:underline}
 <h2 class="section-title" id="changelog">更新内容</h2>
 <div class="release">
   <div class="rel-head">
-    <span class="rel-ver">v1.1.14</span>
+    <span class="rel-ver">v1.1.15</span>
     <span class="rel-date">2026-12-23</span>
     <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">优化</div><div class="txt">在线更新：点「立即安装」后静默完成安装并自动重启，不再需要手动点完安装向导；下载支持断点续传（弱网中断后从断点继续）与失败自动重试；优先使用上次成功的更新源，检查更快。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">单实例保护：重复双击桌面图标不再多开，第二个实例会激活已有窗口到前台；关闭窗口后自动执行数据库 WAL checkpoint，不再残留 -wal/-shm 文件。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">运行日志：运行信息实时写入 ultimatetool_web.log（单个 2MB、保留 3 份轮转），desktop.log 也有大小上限；「打开日志」不再只有占位行。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">备份更完整：「导出配置」补全知识库、场景、HTTP 历史、运行记录与审计日志（仍不含明文密码）；设置页新增「备份数据库」按钮，可下载整库 SQLite 快照（密码为 DPAPI 密文，换机或换 Windows 用户后需重新录入）。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">SFTP 下载统一走系统另存为（大文件/小文件行为一致）；「打开官网」打不开时给出提示；受限环境新增 UTW_WEBVIEW_NO_SANDBOX 环境变量可显式控制 WebView2 沙箱开关。</div></div>
+    <div class="row"><div class="tag">升级</div><div class="txt">版本号升至 v1.1.15：旧版客户端在「设置 → 检查更新」中可直接发现并下载安装本版本。</div></div>
+  </div>
+</div>
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.14</span>
+    <span class="rel-date">2026-12-23</span>
   </div>
   <div class="updates">
     <div class="row"><div class="tag fix">修复</div><div class="txt">弱网或镜像响应慢时「检查更新」不再误报「请求超时」：更新清单读取超时由 5 秒放宽到 12 秒（连接超时仍 2.5 秒、多源并发探测），Gitee 较慢时也能正常返回结果。</div></div>
@@ -350,7 +364,7 @@ footer a{color:#7b8a9e;text-decoration:underline}
 </div>
 
 <p style="text-align:center;margin:26px 0 10px">
-  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 72 个版本 →</a>
+  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 73 个版本 →</a>
 </p>
 
 <h2 class="section-title" id="usage">使用方法</h2>
