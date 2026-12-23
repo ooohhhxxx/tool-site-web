@@ -1,24 +1,24 @@
 {
-  "version": "1.1.15",
+  "version": "1.1.16",
   "date": "2026-12-23",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 23042915,
-  "sha256": "aac9def4ab363b2bad553243a0409eba2622a2e45efc12677497fd1fffd4a2bf",
+  "size": 23054145,
+  "sha256": "789b214ae63c8ff7d0657bbc0d2fae8b2ce53872651d8084ab028a1d1a524bd6",
   "mirrors": [
     {
       "name": "Gitee 国内直下（推荐）",
       "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.15",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.15/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.16",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.16/UltimateToolWeb-Setup.exe"
     },
     {
       "name": "GitHub Pages 备用镜像",
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.15：在线更新支持静默升级（一次点击自动安装并重启、断点续传与失败重试、优先使用上次可用的更新源）；单实例保护；运行日志实时写入并自动轮转；退出时清理 WAL；备份补全并可下载整库 SQLite 快照；SFTP 下载行为统一；官网打不开时给出提示；新增 UTW_WEBVIEW_NO_SANDBOX 开关。"
+  "notes": "v1.1.16：修复 SSH 执行命令超时未生效；HTTP 调试大响应改流式截断避免整包进内存；窗口置顶/记住窗口位置大小设置真正生效并移除未实现的托盘选项；日志保留天数生效；备份补齐 HTTP 表单；SFTP 文本读取上限、打包/上传流式处理、禁止删除远程根目录与上传文件名清洗；删除旧前端冗余包。"
 }
