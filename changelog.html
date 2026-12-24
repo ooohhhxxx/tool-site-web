@@ -85,13 +85,26 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <a class="link" href="./index.html#download">立即下载</a>
   </div>
 </nav>
-<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 75 个版本</span></div>
+<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 76 个版本</span></div>
 <div class="cl-body">
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.18</span>
+    <span class="rel-date">2026-12-24</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag fix">修复</div><div class="txt">只读模式语义统一：开启后除原有的寄存器/变量写入、串口发送与 SFTP 修改外，新增拦截「SSH 执行命令」与 HTTP 非只读请求（POST/PUT/PATCH/DELETE，返回 400 并记录审计）；同时不再误拦纯读取的 SFTP 打包下载。</div></div>
+    <div class="row"><div class="tag fix">修复</div><div class="txt">备份导入改为单事务：设置、连接记录、HTTP 表单、知识库、场景、历史、运行记录与审计任一环节失败时整体回滚，不再留下半成品数据。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">旧版 JSON/JSONL 数据迁移失败时写入完整告警日志（原文件保留，下次启动自动重试）；连接记录不存在的错误提示去掉多余引号。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">系统托盘图标在 Windows 资源管理器重启后自动重新注册恢复（此前会消失直到下次最小化）。</div></div>
+    <div class="row"><div class="tag">升级</div><div class="txt">版本号升至 v1.1.18：旧版客户端在「设置 → 检查更新」中可直接发现并下载安装本版本。</div></div>
+  </div>
+</div>
 <div class="release">
   <div class="rel-head">
     <span class="rel-ver">v1.1.17</span>
     <span class="rel-date">2026-12-23</span>
-    <span class="rel-badge">当前版本</span>
   </div>
   <div class="updates">
     <div class="row"><div class="tag fix">新增</div><div class="txt">系统托盘：设置「关闭窗口时」选择「最小化到托盘」后，点 ✕ 隐藏到托盘而不退出；单击或双击托盘图标恢复窗口并移除图标，右键菜单提供「显示主窗口 / 退出程序」，首次最小化时弹出气泡提示。</div></div>

@@ -96,7 +96,7 @@ footer a{color:#7b8a9e;text-decoration:underline}
         <a class="btn" href="https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe">立即免费下载（Gitee 国内直链）</a>
         <a class="btn btn-doc" href="./SOP.html">查看操作手册</a>
       </div>
-      <p class="meta">版本 v1.1.17 · 2026-12-23 · Windows 10/11 x64 · 23 MB · 免费</p>
+      <p class="meta">版本 v1.1.18 · 2026-12-24 · Windows 10/11 x64 · 23 MB · 免费</p>
       <p class="mirror-tip"><strong>备用下载：</strong><a href="https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe">GitHub Pages 镜像</a>（同一安装包、同一 SHA256；GitHub 访问慢时请用上面的 Gitee 直链） ｜ 旧版客户端可自动检查到本次更新；版本清单见 <a href="./version.json">version.json</a>（含 SHA256 校验值）</p>
     </div>
     <div class="hero-shot">
@@ -254,9 +254,22 @@ footer a{color:#7b8a9e;text-decoration:underline}
 <h2 class="section-title" id="changelog">更新内容</h2>
 <div class="release">
   <div class="rel-head">
+    <span class="rel-ver">v1.1.18</span>
+    <span class="rel-date">2026-12-24</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag fix">修复</div><div class="txt">只读模式语义统一：开启后除原有的寄存器/变量写入、串口发送与 SFTP 修改外，新增拦截「SSH 执行命令」与 HTTP 非只读请求（POST/PUT/PATCH/DELETE，返回 400 并记录审计）；同时不再误拦纯读取的 SFTP 打包下载。</div></div>
+    <div class="row"><div class="tag fix">修复</div><div class="txt">备份导入改为单事务：设置、连接记录、HTTP 表单、知识库、场景、历史、运行记录与审计任一环节失败时整体回滚，不再留下半成品数据。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">旧版 JSON/JSONL 数据迁移失败时写入完整告警日志（原文件保留，下次启动自动重试）；连接记录不存在的错误提示去掉多余引号。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">系统托盘图标在 Windows 资源管理器重启后自动重新注册恢复（此前会消失直到下次最小化）。</div></div>
+    <div class="row"><div class="tag">升级</div><div class="txt">版本号升至 v1.1.18：旧版客户端在「设置 → 检查更新」中可直接发现并下载安装本版本。</div></div>
+  </div>
+</div>
+<div class="release">
+  <div class="rel-head">
     <span class="rel-ver">v1.1.17</span>
     <span class="rel-date">2026-12-23</span>
-    <span class="rel-badge">当前版本</span>
   </div>
   <div class="updates">
     <div class="row"><div class="tag fix">新增</div><div class="txt">系统托盘：设置「关闭窗口时」选择「最小化到托盘」后，点 ✕ 隐藏到托盘而不退出；单击或双击托盘图标恢复窗口并移除图标，右键菜单提供「显示主窗口 / 退出程序」，首次最小化时弹出气泡提示。</div></div>
@@ -392,7 +405,7 @@ footer a{color:#7b8a9e;text-decoration:underline}
 </div>
 
 <p style="text-align:center;margin:26px 0 10px">
-  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 75 个版本 →</a>
+  <a class="cl-back" style="color:#38bdf8;font-size:14px;text-decoration:none" href="./changelog.html">查看全部 76 个版本 →</a>
 </p>
 
 <h2 class="section-title" id="usage">使用方法</h2>
