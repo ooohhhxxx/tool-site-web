@@ -278,6 +278,7 @@ code{background:#e2e8f0;padding:2px 6px;border-radius:4px;font-family:Consolas,m
 <h2>十七、版本记录</h2>
 <table>
   <tr><th>版本</th><th>日期</th><th>主要内容</th></tr>
+  <tr><td>V1.1.19</td><td>2026-12-24</td><td>v1.1.19：desktop.py/ssh.py 拆分（app/winapi.py、services/sftp_ops.py）；前端补充脚本统一 utw-ui-fix.js；UI 自动化测试迁入 tests/ui 并接入 CI；版本检查强断言；新增 SECURITY.md 签名评估；版本号升至 1.1.19。</td></tr>
   <tr><td>V1.1.18</td><td>2026-12-24</td><td>v1.1.18：只读模式统一语义（拦截 SSH exec 与 HTTP 非只读请求、放行 SFTP 打包下载）；备份导入单事务回滚；迁移失败日志；托盘 TaskbarCreated 自动恢复；修正连接记录提示文案；版本号升至 1.1.18。</td></tr>
   <tr><td>V1.1.17</td><td>2026-12-23</td><td>v1.1.17：实现真正的系统托盘（关闭可最小化到托盘、单击恢复、右键显示/退出、气泡提示）；重复启动自动唤醒托盘窗口；设置页恢复「最小化到托盘」选项；版本号升至 1.1.17。</td></tr>
   <tr><td>V1.1.16</td><td>2026-12-23</td><td>v1.1.16：修复 SSH exec 超时不生效；HTTP 大响应流式截断；窗口置顶/位置记忆生效并移除托盘假选项；日志保留天数生效；备份补齐 HTTP 表单；SFTP 读取上限/流式上传打包/根目录删除与文件名防护；删除旧前端冗余包；版本号升至 1.1.16。</td></tr>

@@ -1,24 +1,24 @@
 {
-  "version": "1.1.18",
+  "version": "1.1.19",
   "date": "2026-12-24",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 23071503,
-  "sha256": "fc70bb955e5e171777ad8f1b334de73c4d49fb69791139d5a14bde3c31c061d0",
+  "size": 23076555,
+  "sha256": "88ba6e2d7467827a5347faa08dce35899fab5e7a2b90c21501b81af7b1be2ed1",
   "mirrors": [
     {
       "name": "Gitee 国内直下（推荐）",
       "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.18",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.18/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.19",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.19/UltimateToolWeb-Setup.exe"
     },
     {
       "name": "GitHub Pages 备用镜像",
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.18：统一只读模式语义（拦截 SSH 执行命令与 HTTP 非只读请求，放行纯读取的 SFTP 打包下载）；备份导入单事务原子回滚；旧数据迁移失败写入日志；托盘在资源管理器重启后自动恢复图标；修正连接记录错误文案。"
+  "notes": "v1.1.19：工程化整理——拆分 desktop/ssh 热点模块（winapi.py / sftp_ops.py 混入类）；前端补充脚本统一命名 utw-ui-fix.js；UI 自动化测试迁入 tests/ui 并接入 CI；版本检查强断言；补充签名评估。"
 }

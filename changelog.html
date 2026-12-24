@@ -85,13 +85,26 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <a class="link" href="./index.html#download">立即下载</a>
   </div>
 </nav>
-<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 76 个版本</span></div>
+<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 77 个版本</span></div>
 <div class="cl-body">
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.19</span>
+    <span class="rel-date">2026-12-24</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag fix">优化</div><div class="txt">代码结构整理：将 desktop.py 中的 Win32 窗口/进程/命名互斥量封装拆到 app/winapi.py，将 ssh.py 中约 400 行 SFTP 操作拆为 app/services/sftp_ops.py 混入类；对外接口与行为保持不变，桌面壳与 SSH 模块显著瘦身便于维护。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">前端补充脚本统一命名为 utw-ui-fix.js（原 utw-v116-fix.js，旧标签自动迁移）；修正补丁文档中过时的托盘说明；frontend/src 增加说明明确其非发布源码，避免误构建覆盖。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">UI 自动化回归（12 模块 + 本地 mock 对端 + 托盘/单实例/静默升级专项脚本）正式迁入仓库 tests/ui 并附运行说明；新增 GitHub Actions CI（后端 pytest 55 项、Python/JS 语法检查、版本一致性校验）；版本/检查更新探针改为强断言，网络失败不再误判通过。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">新增 SECURITY.md：记录当前安全模型、代码签名与更新清单独立签名的评估结论、缓解措施与未来触发条件。</div></div>
+    <div class="row"><div class="tag">升级</div><div class="txt">版本号升至 v1.1.19：旧版客户端在「设置 → 检查更新」中可直接发现并下载安装本版本。</div></div>
+  </div>
+</div>
 <div class="release">
   <div class="rel-head">
     <span class="rel-ver">v1.1.18</span>
     <span class="rel-date">2026-12-24</span>
-    <span class="rel-badge">当前版本</span>
   </div>
   <div class="updates">
     <div class="row"><div class="tag fix">修复</div><div class="txt">只读模式语义统一：开启后除原有的寄存器/变量写入、串口发送与 SFTP 修改外，新增拦截「SSH 执行命令」与 HTTP 非只读请求（POST/PUT/PATCH/DELETE，返回 400 并记录审计）；同时不再误拦纯读取的 SFTP 打包下载。</div></div>
