@@ -85,13 +85,27 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <a class="link" href="./index.html#download">立即下载</a>
   </div>
 </nav>
-<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 78 个版本</span></div>
+<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 79 个版本</span></div>
 <div class="cl-body">
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.21</span>
+    <span class="rel-date">2026-12-26</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">新增</div><div class="txt">场景「导出场景」改走后端脱敏接口：已保存的场景导出为 JSON 时会清空 Authorization / password / token 等敏感键值并标记 secrets_removed，不改动库内数据；未保存或接口不可用时自动回退本地导出并提示不含脱敏。</div></div>
+    <div class="row"><div class="tag">新增</div><div class="txt">场景「导入场景」改走后端入库：同名自动改名（如「（导入）」）不覆盖已有场景，非法步骤自动丢弃并计数，兼容旧版网页端导出的场景文件；导入后自动刷新场景列表并载入，失败时给出明确错误提示。</div></div>
+    <div class="row"><div class="tag">新增</div><div class="txt">场景页新增「批量 / 循环」运行面板：支持单次或批量（变量集逐行 k=v 或 JSON 数组）、循环轮次（0 表示持续运行）、轮间隔与失败即停，可一键保存变量集到场景、随时停止持续运行，面板内实时显示每次执行汇总表（轮次/数据组/结果/首个失败步骤）。</div></div>
+    <div class="row"><div class="tag">新增</div><div class="txt">更新清单 Ed25519 签名校验：客户端内置公钥强制验签，未签名或被篡改的更新清单源直接跳过并自动尝试其他源，防止更新地址或安装包哈希被中间人替换；签名私钥仅保存在发布机本地、不进程序与仓库，并新增签名/校验工具与操作文档。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">发布流程所有 version.json 均带签名；软件内「检查更新」若遇到签名不通过的源会继续探测其余源，全部失败时提示「清单签名校验失败」；升级测试脚本改用真实私钥为本地模拟清单签名，端到端覆盖验签链路。</div></div>
+    <div class="row"><div class="tag">升级</div><div class="txt">版本号升至 v1.1.21：旧版客户端在「设置 → 检查更新」中可直接发现并下载安装本版本。</div></div>
+  </div>
+</div>
 <div class="release">
   <div class="rel-head">
     <span class="rel-ver">v1.1.20</span>
     <span class="rel-date">2026-12-26</span>
-    <span class="rel-badge">当前版本</span>
   </div>
   <div class="updates">
     <div class="row"><div class="tag">新增</div><div class="txt">场景导出（JSON 备份/分享）：后端新增导出接口，导出包会清空 Authorization / password / token 等敏感键值并标记 secrets_removed，不影响库内原场景，便于安全分享给同事。</div></div>

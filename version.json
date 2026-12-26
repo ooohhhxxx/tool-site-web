@@ -1,24 +1,26 @@
 {
-  "version": "1.1.20",
+  "version": "1.1.21",
   "date": "2026-12-26",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 23089797,
-  "sha256": "651d0f61686550b078a27748a9977f0d9e72b28deceb7e9ad7a50a2e21764611",
+  "size": 23094669,
+  "sha256": "2b588338b026e496c583ddc685900975f0393bc458b14fb6cd76d4e90a6f0bd8",
   "mirrors": [
     {
       "name": "Gitee 国内直下（推荐）",
       "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.20",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.20/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.21",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.21/UltimateToolWeb-Setup.exe"
     },
     {
       "name": "GitHub Pages 备用镜像",
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.20：场景编排增强——场景导出（敏感键脱敏）/导入（冲突三策略、非法步骤计数、兼容旧版网页导出格式）；变量集数据驱动批量运行；循环执行（固定轮次/持续运行、失败即停）；场景停止即时打断 SSH 长命令；串口 WebSocket 改事件循环队列。"
+  "notes": "v1.1.21：场景页补全——「导出场景」走后端脱敏接口（敏感键值置空），「导入场景」走后端入库（同名自动改名、非法步骤计数、兼容旧版文件）；新增「批量 / 循环」运行面板（变量集、轮次/间隔/失败即停、停止、保存变量集、执行汇总）；更新清单启用 Ed25519 签名，客户端强制验签。",
+  "alg": "ed25519",
+  "sig": "P+i7UEyg1czaw91pku9k0ZMMAHO+TW+u9WX+f+7Uz7U0lDSTd/10vAL3SzVQNyp/GqYLZjqlGjCubMZXrntXDA=="
 }
