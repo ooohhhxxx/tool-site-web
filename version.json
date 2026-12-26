@@ -1,24 +1,24 @@
 {
-  "version": "1.1.19",
-  "date": "2026-12-24",
+  "version": "1.1.20",
+  "date": "2026-12-26",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 23076555,
-  "sha256": "88ba6e2d7467827a5347faa08dce35899fab5e7a2b90c21501b81af7b1be2ed1",
+  "size": 23089797,
+  "sha256": "651d0f61686550b078a27748a9977f0d9e72b28deceb7e9ad7a50a2e21764611",
   "mirrors": [
     {
       "name": "Gitee 国内直下（推荐）",
       "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.19",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.19/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.20",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.20/UltimateToolWeb-Setup.exe"
     },
     {
       "name": "GitHub Pages 备用镜像",
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.19：工程化整理——拆分 desktop/ssh 热点模块（winapi.py / sftp_ops.py 混入类）；前端补充脚本统一命名 utw-ui-fix.js；UI 自动化测试迁入 tests/ui 并接入 CI；版本检查强断言；补充签名评估。"
+  "notes": "v1.1.20：场景编排增强——场景导出（敏感键脱敏）/导入（冲突三策略、非法步骤计数、兼容旧版网页导出格式）；变量集数据驱动批量运行；循环执行（固定轮次/持续运行、失败即停）；场景停止即时打断 SSH 长命令；串口 WebSocket 改事件循环队列。"
 }

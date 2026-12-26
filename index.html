@@ -96,7 +96,7 @@ footer a{color:#7b8a9e;text-decoration:underline}
         <a class="btn" href="https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe">立即免费下载（Gitee 国内直链）</a>
         <a class="btn btn-doc" href="./SOP.html">查看操作手册</a>
       </div>
-      <p class="meta">版本 v1.1.19 · 2026-12-24 · Windows 10/11 x64 · 23 MB · 免费</p>
+      <p class="meta">版本 v1.1.20 · 2026-12-26 · Windows 10/11 x64 · 23 MB · 免费</p>
       <p class="mirror-tip"><strong>备用下载：</strong><a href="https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe">GitHub Pages 镜像</a>（同一安装包、同一 SHA256；GitHub 访问慢时请用上面的 Gitee 直链） ｜ 旧版客户端可自动检查到本次更新；版本清单见 <a href="./version.json">version.json</a>（含 SHA256 校验值）</p>
     </div>
     <div class="hero-shot">
@@ -254,9 +254,24 @@ footer a{color:#7b8a9e;text-decoration:underline}
 <h2 class="section-title" id="changelog">更新内容</h2>
 <div class="release">
   <div class="rel-head">
+    <span class="rel-ver">v1.1.20</span>
+    <span class="rel-date">2026-12-26</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">新增</div><div class="txt">场景导出（JSON 备份/分享）：后端新增导出接口，导出包会清空 Authorization / password / token 等敏感键值并标记 secrets_removed，不影响库内原场景，便于安全分享给同事。</div></div>
+    <div class="row"><div class="tag">新增</div><div class="txt">场景导入：支持单个包与全量包，同名冲突可选「自动改名（默认）/ 覆盖 / 跳过」；非法步骤自动丢弃并计数，兼容原版网页端导出的旧格式场景文件；整批导入单事务写入，失败整体回滚。</div></div>
+    <div class="row"><div class="tag">新增</div><div class="txt">变量集批量运行（数据驱动）：场景可保存变量集（dataset），批量模式逐组代入变量串行执行，每组独立判定通过/失败；运行记录与 Markdown 报告新增「执行汇总」表（轮次、数据组、结果、首个失败步骤与错误），密码类变量自动掩码为 ***。</div></div>
+    <div class="row"><div class="tag">新增</div><div class="txt">循环执行：运行时可指定循环轮次（0 表示持续运行直到停止或失败）、间隔毫秒与「失败即停 / 失败继续」；与批量组合时每轮跑完全部数据组，总执行次数上限 500 次防止误填；在间隔等待中点「停止」立即生效。</div></div>
+    <div class="row"><div class="tag fix">优化</div><div class="txt">场景「停止」可即时打断正在执行的 SSH 长命令步骤（此前需等到步骤超时），立即关闭通道并标记为已停止。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">串口实时数据流（WebSocket）改为事件循环队列直达投递，不再每 0.5 秒轮询占用线程；队列满时丢弃最旧数据以保持实时性。</div></div>
+    <div class="row"><div class="tag">升级</div><div class="txt">版本号升至 v1.1.20：旧版客户端在「设置 → 检查更新」中可直接发现并下载安装本版本。</div></div>
+  </div>
+</div>
+<div class="release">
+  <div class="rel-head">
     <span class="rel-ver">v1.1.19</span>
     <span class="rel-date">2026-12-24</span>
-    <span class="rel-badge">当前版本</span>
   </div>
   <div class="updates">
     <div class="row"><div class="tag fix">优化</div><div class="txt">代码结构整理：将 desktop.py 中的 Win32 窗口/进程/命名互斥量封装拆到 app/winapi.py，将 ssh.py 中约 400 行 SFTP 操作拆为 app/services/sftp_ops.py 混入类；对外接口与行为保持不变，桌面壳与 SSH 模块显著瘦身便于维护。</div></div>
