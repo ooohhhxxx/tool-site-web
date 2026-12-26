@@ -1,26 +1,26 @@
 {
-  "version": "1.1.21",
+  "version": "1.1.22",
   "date": "2026-12-26",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 23094669,
-  "sha256": "2b588338b026e496c583ddc685900975f0393bc458b14fb6cd76d4e90a6f0bd8",
+  "size": 23104137,
+  "sha256": "a5a914bfedef399d94113aaddd59981cd751fa30bb57329218a9e1d5675ea722",
   "mirrors": [
     {
       "name": "Gitee 国内直下（推荐）",
       "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.21",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.21/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.22",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.22/UltimateToolWeb-Setup.exe"
     },
     {
       "name": "GitHub Pages 备用镜像",
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.21：场景页补全——「导出场景」走后端脱敏接口（敏感键值置空），「导入场景」走后端入库（同名自动改名、非法步骤计数、兼容旧版文件）；新增「批量 / 循环」运行面板（变量集、轮次/间隔/失败即停、停止、保存变量集、执行汇总）；更新清单启用 Ed25519 签名，客户端强制验签。",
+  "notes": "v1.1.22：场景导出未保存/后端不可用时须二次确认并标明不脱敏，toast 显示清空敏感字段数；批量/循环面板增加未保存提示与「保存并运行」、运行期禁用原运行按钮；更新清单验签支持多公钥轮换与加密私钥，验签失败与网络故障分开提示；scenario 模块拆分，新增版本升级脚本与补丁幂等 CI 校验。",
   "alg": "ed25519",
-  "sig": "P+i7UEyg1czaw91pku9k0ZMMAHO+TW+u9WX+f+7Uz7U0lDSTd/10vAL3SzVQNyp/GqYLZjqlGjCubMZXrntXDA=="
+  "sig": "Tegns1o8+v/rvL71Ua4YXGLsmZb1R+dcKISiyMDMeVDCI/4Jjo1aVOms8Jm4YbUVjDFhAFtHGJrhMWH4gLNcBg=="
 }

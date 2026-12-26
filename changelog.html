@@ -85,13 +85,27 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <a class="link" href="./index.html#download">立即下载</a>
   </div>
 </nav>
-<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 79 个版本</span></div>
+<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 80 个版本</span></div>
 <div class="cl-body">
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.22</span>
+    <span class="rel-date">2026-12-26</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">新增</div><div class="txt">场景导出安全收紧：未保存的场景或后端脱敏导出不可用时，导出前必须二次确认，并明确提示「本地导出的 JSON 不会清除密码/令牌等敏感字段」；导出成功的提示会显示本次清空的敏感字段数量（如「敏感字段已脱敏 2 项」）。</div></div>
+    <div class="row"><div class="tag">新增</div><div class="txt">场景「批量 / 循环」面板体验补全：编辑名称或步骤后显示「有未保存修改」提示；新增「保存并运行」按钮（先保存再按面板参数运行）；面板运行期间自动禁用原页面「运行」按钮，结束后恢复，避免误点报错。</div></div>
+    <div class="row"><div class="tag fix">优化</div><div class="txt">更新检查错误提示更准确：清单签名校验未通过时明确说明「已拒绝不可信更新」，不再误导为「可稍后重试」；只有纯网络故障才提示可重试，签名与网络混合故障分别说明。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">更新清单验签支持多公钥轮换（可同时信任多把公钥）与口令加密私钥（环境变量或显式交互输入），便于长期安全运维与密钥更换。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">发布与回归防线：新增版本号一键升级工具（同时更新安装脚本、更新源、界面字面量与测试断言，并支持 --check 一致性自检）；CI 增加版本一致性扩展校验与前端补丁幂等/语法检查；场景编排后端拆分为规则、执行引擎与编排门面三个模块（行为不变）。</div></div>
+    <div class="row"><div class="tag">升级</div><div class="txt">版本号升至 v1.1.22：旧版客户端在「设置 → 检查更新」中可直接发现并下载安装本版本。</div></div>
+  </div>
+</div>
 <div class="release">
   <div class="rel-head">
     <span class="rel-ver">v1.1.21</span>
     <span class="rel-date">2026-12-26</span>
-    <span class="rel-badge">当前版本</span>
   </div>
   <div class="updates">
     <div class="row"><div class="tag">新增</div><div class="txt">场景「导出场景」改走后端脱敏接口：已保存的场景导出为 JSON 时会清空 Authorization / password / token 等敏感键值并标记 secrets_removed，不改动库内数据；未保存或接口不可用时自动回退本地导出并提示不含脱敏。</div></div>
