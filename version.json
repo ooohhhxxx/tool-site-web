@@ -1,26 +1,26 @@
 {
-  "version": "1.1.24",
+  "version": "1.1.25",
   "date": "2026-12-27",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 23128094,
-  "sha256": "106ce2b500ff309e3cf475ff85713eb3d5330ef863bd2144fa797008dc6618f9",
+  "size": 23142524,
+  "sha256": "e242a5ca7b72ae950a8f99ac3f67a844cc81d78ce29e5e7f610f725ad82c21e8",
   "mirrors": [
     {
       "name": "Gitee 国内直下（推荐）",
       "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.24",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.24/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.25",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.25/UltimateToolWeb-Setup.exe"
     },
     {
       "name": "GitHub Pages 备用镜像",
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.24：下载保存位置——移除远程文件面板的「SFTP 不可用」提示条；新增设置「下载路径」（留空 = 每次下载弹出系统「另存为」自选位置，填目录 = 直接保存到该目录且同名自动改名）；终端 sz、SFTP 单文件与 SFTP 打包下载统一按此规则保存并提示保存路径；新增 /api/ssh/download、/api/sftp/download-save、/api/download/save、/api/dialog/pick-folder（无对话框环境回退浏览器下载）。",
+  "notes": "v1.1.25：无 SFTP 设备的命令通道文件管理兜底——SFTP 子系统握手失败（EOF during negotiation 等）时自动改用 SSH exec 通道（ls/stat/cat/cat>/mv/rm/mkdir/chmod）驱动文件面板、上传、下载、打包与文本编辑；带一次 SFTP 重试与 ls 回退解析，只读模式照常拦截写操作；会话接口新增 sftp_mode（sftp/exec）。",
   "alg": "ed25519",
-  "sig": "SdZcfg+vPyPsgVtrpR90X9mlmxQW977YnBLDmnb1kMGsmzkcYX+gKRm0WSBneAB6Ku4FMECIDFfxcoZE4U2rAA=="
+  "sig": "wq5uCCoxsCglNXpWWcvpnOa8k6AXICeiOIGR7JdLIZFxAPkKo3TlWZ2CoPZTjfx4RTzHwW3ynhTCde8ECALVAw=="
 }

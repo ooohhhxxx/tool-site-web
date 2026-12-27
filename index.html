@@ -96,7 +96,7 @@ footer a{color:#7b8a9e;text-decoration:underline}
         <a class="btn" href="https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe">立即免费下载（Gitee 国内直链）</a>
         <a class="btn btn-doc" href="./SOP.html">查看操作手册</a>
       </div>
-      <p class="meta">版本 v1.1.24 · 2026-12-27 · Windows 10/11 x64 · 23 MB · 免费</p>
+      <p class="meta">版本 v1.1.25 · 2026-12-27 · Windows 10/11 x64 · 23 MB · 免费</p>
       <p class="mirror-tip"><strong>备用下载：</strong><a href="https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe">GitHub Pages 镜像</a>（同一安装包、同一 SHA256；GitHub 访问慢时请用上面的 Gitee 直链） ｜ 旧版客户端可自动检查到本次更新；版本清单见 <a href="./version.json">version.json</a>（含 SHA256 校验值）</p>
     </div>
     <div class="hero-shot">
@@ -254,9 +254,22 @@ footer a{color:#7b8a9e;text-decoration:underline}
 <h2 class="section-title" id="changelog">更新内容</h2>
 <div class="release">
   <div class="rel-head">
-    <span class="rel-ver">v1.1.24</span>
+    <span class="rel-ver">v1.1.25</span>
     <span class="rel-date">2026-12-27</span>
     <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">新增</div><div class="txt">无 SFTP 设备也能用文件面板：设备 sshd 没有可用的 sftp-server（如 Dropbear/BusyBox 精简系统）时，工具会自动切换到 SSH 命令通道文件管理——经 exec 执行 ls/stat/cat/mv/rm/mkdir/chmod，文件列表、进入/返回目录、新建目录、重命名、改权限、递归删除、文本编辑保存全部照常可用。</div></div>
+    <div class="row"><div class="tag">新增</div><div class="txt">命令通道下载/上传/打包：SFTP 不可用时，单文件下载（按「下载路径」或另存为对话框保存）、多选打包 zip、文件上传（含进度与取消）与文本编辑（sha256 乐观锁）均通过 exec 通道流式完成，下载完成后同样显示保存路径与大小。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">连接时先正常尝试原生 SFTP，失败自动重试一次仍失败才降级为命令通道，避免偶发握手失败误降级；远端 stat 不可用时自动回退解析 ls -la；会话信息新增 sftp_mode（sftp / exec）标识当前文件通道类型，终端与文件面板互不影响。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">只读模式同样覆盖命令通道文件管理：拦截新建目录、重命名、改权限、删除、上传与文本保存；纯读取的列表、查看、下载与打包照常放行并记入审计。</div></div>
+    <div class="row"><div class="tag">升级</div><div class="txt">版本号升至 v1.1.25：旧版客户端在「设置 → 检查更新」中可直接发现并下载安装本版本。</div></div>
+  </div>
+</div>
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.24</span>
+    <span class="rel-date">2026-12-27</span>
   </div>
   <div class="updates">
     <div class="row"><div class="tag">新增</div><div class="txt">下载保存位置可选：默认每次下载都弹出系统「另存为」对话框，自己选择保存到哪里（并记住上次选择的目录作为下次起点）；也可以在「设置 → 日志与数据 → 下载路径」里填一个固定目录，之后所有远程文件下载直接保存进去，不再每次询问。</div></div>
