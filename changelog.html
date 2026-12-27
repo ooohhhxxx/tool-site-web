@@ -85,13 +85,25 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <a class="link" href="./index.html#download">立即下载</a>
   </div>
 </nav>
-<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 80 个版本</span></div>
+<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 81 个版本</span></div>
 <div class="cl-body">
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.23</span>
+    <span class="rel-date">2026-12-27</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">新增</div><div class="txt">SSH 终端「sz」下载接管：在终端里照常输入 sz &lt;文件&gt;（支持 -b / -e 等选项、多个文件、含空格或引号的路径，相对路径按提示符里的当前目录解析），工具不再让远端跑 ZMODEM，而是自动清掉该行并经 SSH 命令通道（wc -c + base64，16MB 上限、字节数校验）取回文件后下载到本机——设备没有 SCP / SFTP / 不支持 ZMODEM 也能下载。</div></div>
+    <div class="row"><div class="tag">新增</div><div class="txt">后端新增 POST /api/ssh/exec-download（纯读取）：只读模式下同样放行并记录审计，对普通「执行 SSH 命令」的只读拦截保持不变；错误原因明确提示（文件不存在或无权限、超过 16MB、设备不支持 base64 命令、返回内容被截断等）。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">SFTP 不可用（设备 sshd 未启用 sftp-server，如出现 EOF during negotiation）时，远程文件面板顶部直接提示「可直接在终端输入 sz &lt;文件&gt; 下载」；SFTP 恢复可用后提示自动消失，不再让「下载」按钮静默无响应。</div></div>
+    <div class="row"><div class="tag">升级</div><div class="txt">版本号升至 v1.1.23：旧版客户端在「设置 → 检查更新」中可直接发现并下载安装本版本。</div></div>
+  </div>
+</div>
 <div class="release">
   <div class="rel-head">
     <span class="rel-ver">v1.1.22</span>
     <span class="rel-date">2026-12-26</span>
-    <span class="rel-badge">当前版本</span>
   </div>
   <div class="updates">
     <div class="row"><div class="tag">新增</div><div class="txt">场景导出安全收紧：未保存的场景或后端脱敏导出不可用时，导出前必须二次确认，并明确提示「本地导出的 JSON 不会清除密码/令牌等敏感字段」；导出成功的提示会显示本次清空的敏感字段数量（如「敏感字段已脱敏 2 项」）。</div></div>
