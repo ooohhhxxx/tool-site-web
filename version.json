@@ -1,26 +1,26 @@
 {
-  "version": "1.1.23",
+  "version": "1.1.24",
   "date": "2026-12-27",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 23110189,
-  "sha256": "d0859fdbe27fa7cef244a5ac49f8555c1abab4508a83f6e8b1681ea57bd370c9",
+  "size": 23128094,
+  "sha256": "106ce2b500ff309e3cf475ff85713eb3d5330ef863bd2144fa797008dc6618f9",
   "mirrors": [
     {
       "name": "Gitee 国内直下（推荐）",
       "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.23",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.23/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.24",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.24/UltimateToolWeb-Setup.exe"
     },
     {
       "name": "GitHub Pages 备用镜像",
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.23：SSH 终端 sz 接管下载——输入 sz <文件> 直接保存到本机（经 SSH 命令通道 wc + base64，不依赖 SFTP / ZMODEM；相对路径按提示符目录解析，支持多文件）；SFTP 不可用时文件面板给出用法提示；新增 POST /api/ssh/exec-download（16MB 上限、字节数校验、只读放行并记审计）。",
+  "notes": "v1.1.24：下载保存位置——移除远程文件面板的「SFTP 不可用」提示条；新增设置「下载路径」（留空 = 每次下载弹出系统「另存为」自选位置，填目录 = 直接保存到该目录且同名自动改名）；终端 sz、SFTP 单文件与 SFTP 打包下载统一按此规则保存并提示保存路径；新增 /api/ssh/download、/api/sftp/download-save、/api/download/save、/api/dialog/pick-folder（无对话框环境回退浏览器下载）。",
   "alg": "ed25519",
-  "sig": "oD/ZWmud76jipxsw9brLa9mPGMdOMAz9aolnos+GXckdNNULywFwzNac0srzIL2eowLBBCdyOiw2NiRhfvGADA=="
+  "sig": "SdZcfg+vPyPsgVtrpR90X9mlmxQW977YnBLDmnb1kMGsmzkcYX+gKRm0WSBneAB6Ku4FMECIDFfxcoZE4U2rAA=="
 }

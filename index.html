@@ -96,7 +96,7 @@ footer a{color:#7b8a9e;text-decoration:underline}
         <a class="btn" href="https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe">立即免费下载（Gitee 国内直链）</a>
         <a class="btn btn-doc" href="./SOP.html">查看操作手册</a>
       </div>
-      <p class="meta">版本 v1.1.23 · 2026-12-27 · Windows 10/11 x64 · 23 MB · 免费</p>
+      <p class="meta">版本 v1.1.24 · 2026-12-27 · Windows 10/11 x64 · 23 MB · 免费</p>
       <p class="mirror-tip"><strong>备用下载：</strong><a href="https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe">GitHub Pages 镜像</a>（同一安装包、同一 SHA256；GitHub 访问慢时请用上面的 Gitee 直链） ｜ 旧版客户端可自动检查到本次更新；版本清单见 <a href="./version.json">version.json</a>（含 SHA256 校验值）</p>
     </div>
     <div class="hero-shot">
@@ -254,9 +254,22 @@ footer a{color:#7b8a9e;text-decoration:underline}
 <h2 class="section-title" id="changelog">更新内容</h2>
 <div class="release">
   <div class="rel-head">
-    <span class="rel-ver">v1.1.23</span>
+    <span class="rel-ver">v1.1.24</span>
     <span class="rel-date">2026-12-27</span>
     <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">新增</div><div class="txt">下载保存位置可选：默认每次下载都弹出系统「另存为」对话框，自己选择保存到哪里（并记住上次选择的目录作为下次起点）；也可以在「设置 → 日志与数据 → 下载路径」里填一个固定目录，之后所有远程文件下载直接保存进去，不再每次询问。</div></div>
+    <div class="row"><div class="tag">新增</div><div class="txt">设置页新增「下载路径」：支持手动输入并保存、点「选择…」弹出系统文件夹选择对话框、点「每次询问」恢复每次弹窗；留空即每次询问，填写目录即固定保存位置（目录不存在会自动创建）。</div></div>
+    <div class="row"><div class="tag fix">优化</div><div class="txt">终端 sz 下载、SFTP 单文件下载与 SFTP 打包下载统一按「下载路径」规则保存，完成后 toast 显示保存到的完整路径与大小；固定目录内同名文件不会覆盖，自动追加 (2)、(3)… 序号。</div></div>
+    <div class="row"><div class="tag fix">优化</div><div class="txt">移除远程文件面板顶部「SFTP 不可用也能下载」黄色提示条（v1.1.23 已能直接在终端用 sz 下载，无需常驻说明）；无系统对话框的环境（非 Windows 等）自动回退浏览器下载，功能不受影响。</div></div>
+    <div class="row"><div class="tag">升级</div><div class="txt">版本号升至 v1.1.24：旧版客户端在「设置 → 检查更新」中可直接发现并下载安装本版本。</div></div>
+  </div>
+</div>
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.23</span>
+    <span class="rel-date">2026-12-27</span>
   </div>
   <div class="updates">
     <div class="row"><div class="tag">新增</div><div class="txt">SSH 终端「sz」下载接管：在终端里照常输入 sz &lt;文件&gt;（支持 -b / -e 等选项、多个文件、含空格或引号的路径，相对路径按提示符里的当前目录解析），工具不再让远端跑 ZMODEM，而是自动清掉该行并经 SSH 命令通道（wc -c + base64，16MB 上限、字节数校验）取回文件后下载到本机——设备没有 SCP / SFTP / 不支持 ZMODEM 也能下载。</div></div>
