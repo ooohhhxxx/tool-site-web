@@ -278,6 +278,7 @@ code{background:#e2e8f0;padding:2px 6px;border-radius:4px;font-family:Consolas,m
 <h2>十七、版本记录</h2>
 <table>
   <tr><th>版本</th><th>日期</th><th>主要内容</th></tr>
+  <tr><td>V1.1.26</td><td>2026-12-27</td><td>v1.1.26：终端 sz 下载修复——设备无 base64 时改用 wc+cat 流式读取；有 SFTP/文件通道时 sz 优先走文件通道；无参 sz 给出用法提示，翻历史 / Tab 补全后仍可识别；SSH 断连后明确提示「重连」；打开日志前刷新缓冲。</td></tr>
   <tr><td>V1.1.25</td><td>2026-12-27</td><td>v1.1.25：无 SFTP 设备自动改用命令通道文件管理（ExecFS：ls/stat/cat/mv/rm/mkdir/chmod），文件面板、上传下载、打包与编辑全部可用；一次 SFTP 重试与 ls 回退解析；只读模式同样拦截命令通道写操作；会话新增 sftp_mode；版本号升至 1.1.25。</td></tr>
   <tr><td>V1.1.24</td><td>2026-12-27</td><td>v1.1.24：下载保存位置（留空每次弹「另存为」/ 设置固定目录，同名自动改名）；设置页新增「下载路径」（选择…文件夹对话框、保存、每次询问）；终端 sz、SFTP 单文件与打包下载统一按此保存并提示路径；移除 SFTP 不可用提示条；新增 /api/ssh/download、/api/sftp/download-save、/api/download/save、/api/dialog/pick-folder；版本号升至 1.1.24。</td></tr>
   <tr><td>V1.1.23</td><td>2026-12-27</td><td>v1.1.23：SSH 终端 sz 接管下载（命令通道 wc+base64，不依赖 SFTP/ZMODEM；相对路径按提示符解析）；SFTP 不可用时文件面板给出 sz 用法提示；新增 POST /api/ssh/exec-download（16MB、只读放行并审计）；版本号升至 1.1.23。</td></tr>

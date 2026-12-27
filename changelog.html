@@ -85,13 +85,27 @@ footer a{color:#7b8a9e;text-decoration:underline}
     <a class="link" href="./index.html#download">立即下载</a>
   </div>
 </nav>
-<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 83 个版本</span></div>
+<div class="cl-top"><h1>更新记录</h1><span class="cnt">共 84 个版本</span></div>
 <div class="cl-body">
+<div class="release">
+  <div class="rel-head">
+    <span class="rel-ver">v1.1.26</span>
+    <span class="rel-date">2026-12-27</span>
+    <span class="rel-badge">当前版本</span>
+  </div>
+  <div class="updates">
+    <div class="row"><div class="tag">修复</div><div class="txt">终端 sz 下载在部分设备上没有反应或报「base64: not found」：这类设备通常是精简 BusyBox 系统，没有 base64 命令。现在命令通道下载改为先用 wc -c 探测大小（不可用时跳过），再用 cat 流式读取原始字节并校验长度，全程不依赖设备的 base64；仍保留 16MB 上限保护。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">会话已有文件通道（原生 SFTP，或 v1.1.25 的命令通道文件管理）时，终端 sz 优先走文件通道下载（二进制安全、不依赖远端命令），失败再自动回落 cat 流式读取；保存位置仍按「设置 → 下载路径」规则。</div></div>
+    <div class="row"><div class="tag">优化</div><div class="txt">终端 sz 识别更可靠：不带文件的 sz 直接给出用法提示，不再下发给设备（设备通常没有 ZMODEM 的 sz，只会报错或卡住）；用 ↑ 翻历史、Home/End 等编辑键或 Tab 补全后，改为从终端回显识别当前输入行，仍能接管；支持括号粘贴模式。</div></div>
+    <div class="row"><div class="tag">修复</div><div class="txt">SSH 连接被网络或对端断开后不再出现 paramiko「SSH session not active」：会话列表立即显示未连接，执行命令或下载时明确提示「SSH 连接已断开，请点击「重连」」。</div></div>
+    <div class="row"><div class="tag">修复</div><div class="txt">点击「打开日志」前先刷新日志缓冲，避免编辑器打开时文件内容为空。</div></div>
+    <div class="row"><div class="tag">升级</div><div class="txt">版本号升至 v1.1.26：旧版客户端在「设置 → 检查更新」中可直接发现并下载安装本版本。</div></div>
+  </div>
+</div>
 <div class="release">
   <div class="rel-head">
     <span class="rel-ver">v1.1.25</span>
     <span class="rel-date">2026-12-27</span>
-    <span class="rel-badge">当前版本</span>
   </div>
   <div class="updates">
     <div class="row"><div class="tag">新增</div><div class="txt">无 SFTP 设备也能用文件面板：设备 sshd 没有可用的 sftp-server（如 Dropbear/BusyBox 精简系统）时，工具会自动切换到 SSH 命令通道文件管理——经 exec 执行 ls/stat/cat/mv/rm/mkdir/chmod，文件列表、进入/返回目录、新建目录、重命名、改权限、递归删除、文本编辑保存全部照常可用。</div></div>
