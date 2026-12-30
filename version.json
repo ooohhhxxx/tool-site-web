@@ -1,26 +1,26 @@
 {
-  "version": "1.1.26",
-  "date": "2026-12-27",
+  "version": "1.1.27",
+  "date": "2026-12-30",
   "name": "调试工具",
   "file": "UltimateToolWeb-Setup.exe",
   "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe",
-  "size": 23151865,
-  "sha256": "bddc1e0914f0fca8b14a5d2043f74e497083734715de44a5ecaa98a1b96450b7",
+  "size": 23153034,
+  "sha256": "522463871684d2385792b564aaf5c657cd6eee1d01c9982b35667a8a4f110b49",
   "mirrors": [
     {
       "name": "Gitee 国内直下（推荐）",
       "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/latest/UltimateToolWeb-Setup.exe"
     },
     {
-      "name": "Gitee 固定版本 v1.1.26",
-      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.26/UltimateToolWeb-Setup.exe"
+      "name": "Gitee 固定版本 v1.1.27",
+      "url": "https://gitee.com/ooohhhxxx/tool-site-mirror/releases/download/v1.1.27/UltimateToolWeb-Setup.exe"
     },
     {
       "name": "GitHub Pages 备用镜像",
       "url": "https://ooohhhxxx.github.io/tool-site-mirror/UltimateToolWeb-Setup.exe"
     }
   ],
-  "notes": "v1.1.26：终端 sz 下载修复——设备没有 base64 命令时改用 cat 流式读取，不再报 base64: not found；有 SFTP / 文件通道时优先走文件通道；不带文件的 sz 给出用法提示，翻历史 / Tab 补全后仍能识别；SSH 连接被断开后明确提示点击「重连」。",
+  "notes": "v1.1.27：Modbus 报错提示优化——设备异常码（如 02 非法数据地址）翻译成中文说明与处理建议，不再直接显示 pymodbus 英文异常；设备关闭连接时提示原因并自动重连；快速读写地址栏新增换算提示（40001→0、30001→0）。",
   "alg": "ed25519",
-  "sig": "TwXrAc2yczJnbnb3MCFPPd1Aw5+4SqfCj7/3QMCJdx8D3ruoL2J6muOwKWgqnfCii+0ecIiLuD4TNqb87AG6Bw=="
+  "sig": "jotVeDff+sX5rMdZFlaEZP6LJbdXVwbJzFpaVatNFWriBrhEz4HhTpr6E0O/+i6Hr3p581gdrLvjZCuaxAaoAw=="
 }
